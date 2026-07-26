@@ -1,0 +1,296 @@
+.dashboard-container {
+  background-color: #F8F3EA;
+  min-height: 100vh;
+  color: #0B1957;
+  font-family: sans-serif;
+}
+
+.dashboard-header {
+  background-color: #0B1957;
+  color: #F8F3EA;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dashboard-title {
+  margin: 0;
+}
+
+.header-right {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.welcome-badge {
+  background-color: #FA9EBC;
+  color: #0B1957;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.logout-button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #FA9EBC;
+  cursor: pointer;
+  font-weight: bold;
+  color: #0B1957;
+}
+
+.dashboard-main {
+  max-width: 900px;
+  margin: 30px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 0 20px;
+}
+
+.main-top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.add-note-toggle-btn {
+  background-color: #FA9EBC;
+  color: #0B1957;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.add-note-form {
+  background-color: #FFDBD1;
+  padding: 20px;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #0B1957;
+  outline: none;
+  background: white;
+}
+
+.form-textarea {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #0B1957;
+  outline: none;
+  min-height: 80px;
+  background: white;
+}
+
+.form-submit-btn {
+  width: 120px;
+  padding: 10px;
+  background-color: #0B1957;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.notes-list-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.note-card {
+  background-color: #FFDBD1;
+  padding: 20px;
+  border-radius: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.note-content-area {
+  flex: 1;
+}
+
+.note-number {
+  font-weight: bold;
+  color: #0B1957;
+  font-size: 1.1rem;
+  margin-bottom: 5px;
+  display: block;
+}
+
+.edit-input-field {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border: 1px solid #0B1957;
+  border-radius: 8px;
+  outline: none;
+  background: white;
+}
+
+.edit-textarea-field {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border: 1px solid #0B1957;
+  border-radius: 8px;
+  outline: none;
+  background: white;
+}
+
+.edit-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.save-btn {
+  padding: 10px 15px;
+  background-color: #0B1957;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.cancel-btn {
+  padding: 10px 15px;
+  background-color: #FA9EBC;
+  color: #0B1957;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.note-title {
+  margin-top: 5px;
+  color: #0B1957;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.note-description {
+  margin-top: 5px;
+  color: #0B1957;
+  word-break: break-word;
+}
+
+.note-actions {
+  display: flex;
+  gap: 10px;
+  margin-left: 20px;
+}
+
+.edit-btn {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 8px;
+  background-color: #FFD166;
+  color: #0B1957;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.delete-btn {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 8px;
+  background-color: #0B1957;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.manage-notes-layout {
+  display: flex;
+  max-width: 1100px;
+  margin: 30px auto;
+  gap: 20px;
+  padding: 0 20px;
+}
+
+.users-sidebar {
+  width: 300px;
+  background-color: #FFDBD1;
+  padding: 20px;
+  border-radius: 15px;
+  height: fit-content;
+}
+
+.users-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.user-item {
+  padding: 12px;
+  background-color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.user-item:hover {
+  border-color: #0B1957;
+}
+
+.user-item.active {
+  background-color: #0B1957;
+  color: white;
+}
+
+.user-item.active .user-email {
+  color: #FFDBD1;
+}
+
+.user-email {
+  color: #555;
+  font-size: 0.85rem;
+}
+
+.user-details-section {
+  flex: 1;
+  background-color: #FFDBD1;
+  padding: 25px;
+  border-radius: 15px;
+  min-height: 400px;
+}
+
+.highlight-username {
+  color: #0B1957;
+  font-weight: bold;
+}
+
+.dashboard-divider {
+  border: 0;
+  height: 1px;
+  background-color: #e0d6c8;
+  margin: 15px 0;
+}
+
+.select-prompt {
+  text-align: center;
+  margin-top: 150px;
+  color: #555;
+  font-size: 1.1rem;
+}

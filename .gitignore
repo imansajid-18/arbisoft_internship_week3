@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Pytest
+.pytest_cache/
+
+# Ruff
+.ruff_cache/
+
+# VS Code
+.vscode/
+
+# Environment Variables
+.env
+
+# React
+node_modules/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db

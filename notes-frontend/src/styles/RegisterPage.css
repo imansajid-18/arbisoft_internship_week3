@@ -1,0 +1,74 @@
+.register-container {
+  background-color: #F8F3EA;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: sans-serif;
+}
+
+.register-card {
+  background-color: #FFDBD1;
+  padding: 40px;
+  border-radius: 16px;
+  width: 400px;
+  box-shadow: 0 4px 12px rgba(11, 25, 87, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.register-title {
+  color: #0B1957;
+  margin-bottom: 24px;
+  text-align: center;
+  font-size: 28px;
+}
+
+.register-error {
+  color: #d9534f;
+  font-size: 14px;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+.register-input {
+  padding: 14px;
+  border-radius: 8px;
+  border: 1px solid #0B1957;
+  outline: none;
+  background-color: #F8F3EA;
+  color: #0B1957;
+  font-size: 16px;
+}
+
+.register-button {
+  padding: 14px;
+  border-radius: 8px;
+  border: none;
+  background-color: #FA9EBC;
+  color: #0B1957;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.register-footer-text {
+  margin-top: 20px;
+  color: #0B1957;
+  font-size: 14px;
+}
+
+.register-link {
+  color: #0B1957;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: underline;
+}
